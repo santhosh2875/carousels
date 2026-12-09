@@ -1,0 +1,11 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build materials - kept local only, NOT published
+img/
+style.css
+preview.jpg
+**/slides.html
+**/freebie.html
